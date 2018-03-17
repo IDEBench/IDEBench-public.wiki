@@ -4,6 +4,20 @@
 * Python 3.4 on Linux, Mac or Windows
 * Numpy, SciPy and Pandas (only required when using the data/workflow generator)
 
+## Step 1: Generate a Dataset
+To generate the default domestic flight dataset, run the following command:
+
+`python datagen.py --sample-file data/flights/sample.csv --sample-descriptor data/flights/sample.json --size 500000000`
+
+This will write 500M rows to a CSV file named `dataset.csv`.
+
+## Step 2: Generate the Workload
+To generate a workflow of a certain type and for a specific dataset, use the following command:
+
+`python workflowgen.py --dataset flights --workflow-type independent.json --output myworkflow.json`
+
+This will create a file named`myworkflow.json` that contains 20 interactions (by default). The Workflow Generator uses a random seed, which can be manually set by using the `--seed` option (e.g., `--seed 42`), for instance to to create multiple workflows of the same type.
+
 ## Running the Sample Driver
 IDEBench comes with a sample driver. To test whether your environment is set up correctly, run the following command from IDEBench's root directory.
 
