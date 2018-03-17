@@ -14,5 +14,10 @@ Upon completion you will find a detailed report in CSV format in the `reports` f
 Note that the sample driver is merely a stub implementation of a IDEBench driver. It does not execute any queries.
 
 ## Running the MonetDB Driver
+### Pre-requisites
+* Install MonetDB on your system
+* Install the Python Client API for MonetDB: `pip install pymonetdb`
+
+### Setup
 We recommend setting up MonetDB on your system as it serves a good baseline to compare other systems against, and can be used to compute the ground-truth for custom datasets and/or new workflows.
 To run IDEBench on MonetDB, open `drivers/monetdb.py` and make sure the host, port and credentials to connect to monetdb are set correctly.
