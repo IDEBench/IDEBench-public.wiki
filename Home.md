@@ -19,7 +19,7 @@ To generate a workflow of a certain type and for a specific dataset, use the fol
 This will create a file named`myworkflow.json` that contains 20 interactions (by default). The Workflow Generator uses a random seed, which can be manually set by using the `--seed` option (e.g., `--seed 42`), for instance to to create multiple workflows of the same type.
 For other workflow types, see `data/flights/workflowtypes`.
 
-## Running the Sample Driver
+## Step 3: Running the Sample Driver
 IDEBench comes with a sample driver. To test whether your environment is set up correctly, run the following command from IDEBench's root directory.
 
 `python idebench.py --run-config runconfig_sample.json`
@@ -28,7 +28,7 @@ This will run the `mixed_0` workflow (see `data/flights/workflows`) using the sa
 Upon completion you will find a detailed report in CSV format in the `reports` folder.
 Note that the sample driver is merely a stub implementation of a IDEBench driver. It does not execute any queries.
 
-## Running the MonetDB Driver
+## Step 4: Running the MonetDB Driver
 ### Pre-requisites
 * Install MonetDB on your system
 * Install the Python Client API for MonetDB: `pip install pymonetdb`
