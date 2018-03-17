@@ -3,6 +3,8 @@
 ## Installation
 * Python 3.4 on Linux, Mac or Windows
 * Numpy, SciPy and Pandas (only required when using the data/workflow generator)
+* MonetDB
+* Python Client API for MonetDB: `pip install pymonetdb`
 
 ## Step 1: Generate a Dataset
 To generate the default domestic flight dataset, run the following command:
@@ -14,9 +16,9 @@ This will write 500M rows to a CSV file named `dataset.csv`.
 ## Step 2: Generate the Workload
 To generate a workflow of a certain type and for a specific dataset, use the following command:
 
-`python workflowgen.py --dataset flights --workflow-type independent.json --output myworkflow.json`
+`python workflowgen.py --dataset flights --workflow-type independent.json --output myworkflow`
 
-This will create a file named`myworkflow.json` that contains 20 interactions (by default). The Workflow Generator uses a random seed, which can be manually set by using the `--seed` option (e.g., `--seed 42`), for instance to to create multiple workflows of the same type.
+This will create a file named `data/flights/myworkflow.json` that contains 20 interactions (by default). The Workflow Generator uses a random seed, which can be manually set by using the `--seed` option (e.g., `--seed 42`), for instance to to create multiple workflows of the same type.
 For other workflow types, see `data/flights/workflowtypes`.
 
 ## Step 3: Running the Sample Driver
@@ -29,10 +31,8 @@ Upon completion you will find a detailed report in CSV format in the `reports` f
 Note that the sample driver is merely a stub implementation of a IDEBench driver. It does not execute any queries.
 
 ## Step 4: Running the MonetDB Driver
-### Pre-requisites
-* Install MonetDB on your system
-* Install the Python Client API for MonetDB: `pip install pymonetdb`
+We recommend setting up MonetDB on your system as it serves as a good baseline to compare other systems against, and is an easy way to compute the ground-truth for generated workflows.
 
-### Setup
-We recommend setting up MonetDB on your system as it serves a good baseline to compare other systems against, and can be used to compute the ground-truth for custom datasets and/or new workflows.
-To run IDEBench on MonetDB, open `drivers/monetdb.py` and make sure the host, port and credentials to connect to monetdb are set correctly.
+1. Make sure MonetDB is installed on your system as well as the _pymonetdb_ package for Python.
+2. Create a new database and import the data generated in Step 1 to your database (see [MonetDB Docs](https://www.monetdb.org/Documentation/Cookbooks/SQLrecipes/LoadingBulkData))
+3. Open `drivers/monetdb.py` and make sure the host, port and credentials to connect to your local MonetDB installation are set correctly.
