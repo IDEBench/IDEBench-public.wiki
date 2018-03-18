@@ -20,4 +20,4 @@ TBA.
 ## Publications
 
 Eichmann, Philipp, Emanuel Zgraggen, Zheguang Zhao, Carsten Binnig, and Tim Kraska. "Towards a Benchmark for Interactive Data Exploration." IEEE Data Eng. Bull. 39, no. 4 (2016): 50-61.
-[PDF](http://github.com/IDEBench/IDEBench-public/wiki/1.-Setup)
+[PDF](http://cs.brown.edu/~peichmann/downloads/bide_vision.pdf)
