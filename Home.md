@@ -30,9 +30,16 @@ This will run the `mixed_0` workflow (see `data/flights/workflows`) using the sa
 Upon completion you will find a detailed report in CSV format in the `reports` folder.
 Note that the sample driver is merely a stub implementation of a IDEBench driver. It does not execute any queries.
 
-## Step 4: Running the MonetDB Driver
-We recommend setting up MonetDB on your system as it serves as a good baseline to compare other systems against, and is an easy way to compute the ground-truth for generated workflows.
+## Step 4: Setup MonetDB
+We recommend setting up MonetDB on your system as it serves as a good baseline to compare to other systems, and can be easily used to compute the ground-truth for generated workflows.
 
 1. Make sure MonetDB is installed on your system as well as the _pymonetdb_ package for Python.
 2. Create a new database and import the data generated in Step 1 to your database (see [MonetDB Docs](https://www.monetdb.org/Documentation/Cookbooks/SQLrecipes/LoadingBulkData))
 3. Open `drivers/monetdb.py` and make sure the host, port and credentials to connect to your local MonetDB installation are set correctly.
+
+## Step 5: Compute Ground-truths
+With MonetDB set up you can now compute the ground-truth for all workflows inside of a dataset. For instance, to compute the groundtruth for all workflows for the flight dataset run the following command:
+
+`python idebench.py --settings-dataset flights --driver-name monetdb --groundtruth`
+
+This will place the ground-truths for all workflows in the `data/flights/groundtruths` folder.
