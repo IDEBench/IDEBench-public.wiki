@@ -1,4 +1,5 @@
 <p align="center">
+<br>
 <img src="https://raw.githubusercontent.com/IDEBench/IDEBench-public/master/logo.png" width="500" align="display: inline-block;">
 <br>
 <br>
