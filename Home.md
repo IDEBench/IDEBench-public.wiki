@@ -15,7 +15,7 @@
 1. [Adding Custom Workflows](https://github.com/IDEBench/IDEBench-public/wiki/6.-Adding-Custom-Workflows)
 
 ## License
-TBA.
+MIT
 
 ## Publications
 
