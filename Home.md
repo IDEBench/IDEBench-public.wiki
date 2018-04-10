@@ -17,6 +17,16 @@
 ## License
 MIT
 
+## Cite
+```
+@misc{1804.02593,
+Author = {Philipp Eichmann and Carsten Binnig and Tim Kraska and Emanuel Zgraggen},
+Title = {IDEBench: A Benchmark for Interactive Data Exploration},
+Year = {2018},
+Eprint = {arXiv:1804.02593},
+}
+```
+
 ## Publications
 Eichmann, Philipp, Carsten Binnig, Tim Kraska and Emanuel Zgraggen. "IDEBench: A Benchmark for Interactive Data Exploration".
 [PDF](https://arxiv.org/abs/1804.02593)
