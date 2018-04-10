@@ -18,6 +18,7 @@
 MIT
 
 ## Cite
+Users of IDEBench are requested to use the following BibTeX reference:
 ```
 @misc{1804.02593,
 Author = {Philipp Eichmann and Carsten Binnig and Tim Kraska and Emanuel Zgraggen},
